@@ -1,15 +1,17 @@
 {
-  "version": "8.3.0",
-  "build": 48,
-  "date": "2026-12-17T10:39:04Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/48-afad8d76a4bb04a3911e68cc6241ff82269a13382929c1dc8164edbc8d4d0805.zip",
-  "size": 117882,
-  "sha256": "afad8d76a4bb04a3911e68cc6241ff82269a13382929c1dc8164edbc8d4d0805",
+  "version": "8.3.1",
+  "build": 49,
+  "date": "2026-12-17T11:04:23Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/49-dd3c2dd276728258fef6e7d9d7d000e9106383cbc652d046932adac508d10cb2.zip",
+  "size": 126025,
+  "sha256": "dd3c2dd276728258fef6e7d9d7d000e9106383cbc652d046932adac508d10cb2",
   "changes": [
-    "Мировой рейтинг по очкам карьеры, топ-100 и личное место.",
-    "Уникальные никнеймы и новый экран выбора позывного после «Начать приключение».",
-    "Для подключения рейтинга установите Pulsar-8.3.0.apk поверх игры, не удаляя её."
+    "Тайные рейды — 20 боссов с разными атаками, пять уровней сложности и от 100 до 2000 кристаллов за победу.",
+    "Новая орбитальная станция в рейдах с подсветкой в цвет босса.",
+    "На всех 20 планетах появились свои стреляющие монстры. Новые противники есть и в других режимах с метеоритами.",
+    "Новые фоны бесконечного режима и хардкора, красные сердечки и эффекты потери и восстановления жизни.",
+    "Упрощён ввод никнейма. Существующие отметки сохраняются."
   ],
   "minShell": 50,
-  "signature": "aa361fda168e623d2c957bd3e23b6bc6ee2ebb07d625694712235fcda4bea74cd1407d12fa0fc5fb5c85e22d9cfc269874333b076ef9d0d97ae6c162cc654a1cfb823f7414af64cb860f4f7b723e52ea3c4c5817e6f64937e098cbd50fb89ffd51c3f0e0ae27da6fa0b90127a52541c19fbae3679cf1200dd647b8945dc4f8c6fd68c1d6794e349fe8b8368618c5362650d06ce56695e0857e84534cb8784babc3f48e3e893e6417e1d995ab6cb69ffa869e0282e7ee1d73a3511931fc380fe403c5f6fec74dc982f1ed8172e8188b40fdd79330e158c4efc721feafd0a369102da58e20f31a696390d59416d2503b24ebb8bcc892488bc5e2453590584f6cdd4289057bbbdd455f5744ef41996d6bfbae7e7ed670d06f46e6d3443bf37361e4899f46f50ffe47292a98e34b749f38d653c7e72a3fdaa6a9aa6f75c4213d9ccb2934e6bec53eaefd1357ad363bddd63cc153c9a548fcb0849c1d9f91fd9ada27fb5e6d285210efa930dcc98b1e226a053fc20b7bb1a8bfbb04441d99b46e0b36"
+  "signature": "32d462b52c97bde0c7f9678c9ba760856c3827856283e5ed18b8d3c630210c7a5e02666346a80ae633344d057f1d878dfca692271a194caabe5240784f207e7831c199d8f2f5a5dd9f84f36b79a0ff7944528a660a0e4805b5f40f207587fc20caa360488f11d43b96cd04df5eb779ce0ffbbb09edd40f742c16e18d3ba601a8125ec98e21e7396343a5b6f12a1b61a7cd86fcacd766adb5b05d7db984b740d38d531624142b2b11a3c0e3d16834d2b11b63fa40bfe0d962d0a5192bd358da1ea287dc1e6751510febe0dd372eafd09857734bfcd977ed60f97daf8390e96de0fcf216537828544950f21eb084c11f183be55b1b05232b2f47c2f3dae180b5bc01cd760b86eae0b540665dbdd2bd3e41704a64d248af222df7199318bcef7bd6a6b76c35b98b2e9c60b03e32406c5cbaf2e5b885e688c21a2f6721d4026499d452b97bfd8bb6430715bd1bd1c0d0eca3ce001353237fb09246ddd7be383896108c90fe92ad7eea9057f30a540d1d5ba81369854079d1853be06b4b3b0b7f5f08"
 }
