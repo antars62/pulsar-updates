@@ -1,17 +1,16 @@
 {
-  "version": "8.2.2",
-  "build": 45,
-  "date": "2026-12-17T06:17:50Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/45-0152a7eaa41fde6e709ec004c2f9ccbdbd62c6398dfeb3c18046b9a6170ec779.zip",
-  "size": 97287,
-  "sha256": "0152a7eaa41fde6e709ec004c2f9ccbdbd62c6398dfeb3c18046b9a6170ec779",
+  "version": "8.2.3",
+  "build": 46,
+  "date": "2026-12-17T06:55:46Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/46-f6e48b4463b3cf9f13b372f3a1a0300c6c20777a7074a9a360dfe4e320148286.zip",
+  "size": 110858,
+  "sha256": "f6e48b4463b3cf9f13b372f3a1a0300c6c20777a7074a9a360dfe4e320148286",
   "changes": [
-    "У каждой планеты свои пейзажи, метеориты и три босса",
-    "В кампании сложность растёт от первого босса к финальному",
-    "Орбитальная арена с 28 боссами в случайном порядке",
-    "Обновлён баланс здоровья боссов во всех режимах",
-    "Новые эффекты восьми боевых умений"
+    "Продолжайте бой с паузы во всех девяти режимах. Игра запоминает открытые разделы, а также ход открытия кейса и вращения колеса.",
+    "Боевые умения действуют ограниченное время. Добавлены таймеры и эффекты потери и восстановления жизни.",
+    "У каждого котика появились история, характер и особые способности. Фиолетовые воронки убраны с планет.",
+    "Кейсы открываются сразу после покупки с новой анимацией и звуками. В меню и боях появились новые музыкальные темы."
   ],
   "minShell": 43,
-  "signature": "34d8fe05dea5fac6de8882ec4a284113a5b4daf9e4f2a9f3e14be870a20395a7875483e167aec5f8c79a7a9dc7b1781828f98b29ef92b0967a006f1f03e08236181c1d8d123dd3d106b7b21f08a04fa913985dd1c74bf57e181b6fc1339b45e8592f60a07b2625f601ee0a42b609eaef4c17e9c2b4cca095393e1d69bb4ddbafab3459fbfde300db783ab0cce90cf210ff5838f1df1dd051e284a278b5c28822e16d6422110c6c06e724e71a3ebe420bf9f2bf6d772f7617770f403bc842e3764d99b2af154018fd816643d46e620c9957923349ae06abb8e4ede9b73d5b933c06c0f52dd4bfa4b1cc282883db95e5ac0a1d637791540c61024c4abbb90742697c2546a996c33f24357915ca636328e8050ec90246344c7499a60afbde33fd57fa9879d3b0515116e02be032aa19764f8df56847566b75e551f0dd3ddce1068fee6a34156ac9886dbc3bce6c5c1986df9e627bcad169daf05dc6b56a5a20967b3aeae053bde0ba3efa89258d900d139688d273ab70522e57de33077fd6666728"
+  "signature": "33ac36957cc922e5eea32f08eba85b517a0019ef00e03badbbd02090c69f41b38a0331626aec75089c1e823100a76a3edbae890e5263289a0085570171b20b3fd65d8223079efdf9499234c07cfa43bbe6c7f9cf8691914455f231668067937a53a75cc09cb1315036dd183ff79f66458b56b90e8c372faec922c14e5c90ffe3be7a0a9a7d44d99f1e3a2e3e999daf3e66d31521b2b4c341ba90a58407117c16de6907468be13fbedbe92e4d6bd376799a151f69feed1709e11b0d74aaa739b10364bc5c3e65ed8f85be7f92d97a022ac5a5281ad8afc9bf40472f92bedf158bd820f2190fca721f60671d0e045e7afa68ad305e9b9c782e2f0d5c0e5ed558c4872b8644c40e43481b7a30b12712dac764681ed432172ff3fe2049e254fb87451af34a3ec175ec602108f9b72723fa9b93f39a48d6fb1eba4ce7be70c9efdc4821bde5289f514e0aa3824b88fdb28e5beb1ded27e95fbe12cd226fc870f60ad90cb2bc6dc4b092a6d19cc9b26320410c248c0e8b84937fcfba6918d7b85a2901"
 }
