@@ -1,15 +1,17 @@
 {
-  "version": "8.4.2",
-  "build": 52,
-  "date": "2026-12-17T20:49:09Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/52-ee1965ad059d0e7f2d97e1ce51350f01747c56fa4b0ab5353fa62a39d6d334a5.zip",
-  "size": 137537,
-  "sha256": "ee1965ad059d0e7f2d97e1ce51350f01747c56fa4b0ab5353fa62a39d6d334a5",
+  "version": "8.5.0",
+  "build": 53,
+  "date": "2026-12-17T21:25:26Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/53-3648b2422e3b3654eda975c7c89a897eab29fc605cb285b5a8e0d24ad5953828.zip",
+  "size": 149020,
+  "sha256": "3648b2422e3b3654eda975c7c89a897eab29fc605cb285b5a8e0d24ad5953828",
   "changes": [
-    "Лунная шахта с десятью этажами, общим сбором кристаллов и улучшением склада. Уровень старой станции переносится автоматически.",
-    "Лунные ядра за боссов, рейды и испытания недели. Звёздная пыль открывает оформление вагонеток.",
-    "Мутации удалены. Сохранённые бои с открытым экраном мутаций продолжаются с паузы."
+    "«Сверхновая». В Академии распределяйте опыт между пилотами. Усиления экипировки сохранены, дубликаты принесли опыт.",
+    "Лунный и Сверхновый кейсы, выбор бонуса и сезонные ауры Колеса дня.",
+    "Обновлены станция, Башня и Подземелье. В лаборатории появились пять направлений исследований.",
+    "Шесть дальних экспедиций и события в пути. После трёх разведок за день награда снижается. После 20-го уровня реактор дорожает быстрее.",
+    "Сначала показывается заставка, затем доступные награды. Незавершённый бой можно продолжить из меню."
   ],
   "minShell": 50,
-  "signature": "674465fbb03ee66c7ab828b072f24fee48d0b325191c0f49c775c34d6e2b0681fbe6fa8bc5f62436fc9bbae4f855392d1830a9594ab124623cb7dae3ce635a9d395653cee46aa53ae28e9c2c3901907f374895d844387b7dea74d4fb4dcead47046a4b04cff9d2a5dac860603fbf4d71976af3c388d838dddde5cc030a9549dd5994819e033039491cbdee2965635c46ee9cde87f85e16dc0b2a2e90092beb1be2538c6c44de5b320f6769dab93872db3b9561bd17dcd4f05d0774038bcbff1579bc34ea1ceab162b3e99281806f8a445d2427198cfeb6c5f7013356843cd62ce819cad1d6923d6546ce90f39e417cf2558ebe16542be8ae56b2a2d7b8fe1527327e60d4ae956ed1f85aed256c01eb2eb8d733aaa1df885f9f710a65e742cff47d9edae4b23d692ce20599c945352b2d7b02158844eff85a876a8fabba508a7c97c5ccc70e3acb977e8f0a16bf7c015450696c1752cd2ff5af27266187d1f51b51450419157ae9d6b1c4957218b1553feb1364bf4a0c45ec6f1a99f946d9aba4"
+  "signature": "c7e642c68757c734b57aae6c5c60dfdc6d818b95486948d7ca93ec792dbf891ca4f6f161556f7f6ee171aae8724cea4b81e2f027092a82bf09edd6b337d055872e37990278a87173df386096bd7a341cc21c59ead5199745adb4634a2ef48e7a33c0fd37264118e2d5c949f9fba4fd6a6e7cbfff6b67bea2107d3cd22ca21ad23ce7e5fbc6ad0657718c02aefc0bb29592769a3fac9dabec99051e01efb2aa4d57ecb0378aaf95adb508aa37523a0c27891ae43ad536ff11f682cc1ce09ee913a5b940bc9af13596ab3b5a7a1df6133b2e36296856a2f57a8bd7c221096e60206c5b0122c50fecc154d2db5756df3685fd091f47a7475516a8f57865eec018a07e4be279f66787f9694d65ada26087f64bbc5493474070b4408d7a6096391baf998981476f8477a58b07b67b23b4cbb21822ea362f9fdf27a4e2f58304486cd8d816d3eba01a2bb44533b1c25e5bd6f6a0619d0d17f9673abf9d38b78eae1227d4ea3ce3114c4b8cf64dd9b9684f34f32b3a36467158e20ac080defb8ff54a8c"
 }
