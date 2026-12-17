@@ -1,18 +1,15 @@
 {
-  "version": "8.4.0",
-  "build": 50,
-  "date": "2026-12-17T11:30:17Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/50-85bf93115e9d099b815bc67f0846960b0b4463f13becb7ff99936dc5c6faead0.zip",
-  "size": 132709,
-  "sha256": "85bf93115e9d099b815bc67f0846960b0b4463f13becb7ff99936dc5c6faead0",
+  "version": "8.4.1",
+  "build": 51,
+  "date": "2026-12-17T15:26:38Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/51-32eef847e933f8a23603dce4c1fb50b5cba7f21c297ddfbb61785e50482f865c.zip",
+  "size": 133598,
+  "sha256": "32eef847e933f8a23603dce4c1fb50b5cba7f21c297ddfbb61785e50482f865c",
   "changes": [
-    "Созвездие силы — 60 общих навыков в шести ветвях. Выбирайте до двух высших навыков одновременно.",
-    "У каждого из 35 пилотов теперь пять личных талантов. Они открываются на уровнях 10, 25, 50, 75 и 100.",
-    "Карту можно двигать и приближать. Сброс с подтверждением бесплатно возвращает все вложенные очки.",
-    "Новая панель показывает очки, опыт, высшие навыки и прогресс каждой ветви.",
-    "Старые навыки и накопленный опыт сохранены. Боевые усиления по-прежнему действуют ограниченное время.",
-    "Поле кода убрано при создании и изменении никнейма."
+    "Исправлен сбой при открытии «Мутаций» и повторном запуске игры. Для «Тарана» достаточно одного усиления «Барьер».",
+    "При ошибке отображения восстановленного экрана игра может перейти на паузу или в меню. Баланс мутаций не менялся.",
+    "Обновлены значки очков навыков и боевого опыта."
   ],
   "minShell": 50,
-  "signature": "5d2328c8e55a592f08fdcc2caf5686ee89cb418313f31a9c9cbf883e72f35db7b3e34be2dab302c49689f05e7b55ad458f6aebb777f663874f55a9c435d16d08a0982405660e2b4a9002ea1faa82d1fe16b753b3faa92b3e7d3211f7ee8aeeffc870bad1bcd5c73e6e56bb4ac37ebbcc9f64b6d428d26da4c70c02f6244d058bdbf45c0a736af9e43a601f831078fcad8ec724b28a42babcb815a74ba70b2041603ba4f7f740170de907f836b227d5dd67ec9b14fdcbb143e892cddd6703ec637eb5d4d19a3c96be0bfef690830d74b3fbd48565112ba06177fbd59a336df766d4f608775cd641916399a82f49f6a149cbbf27b0d582103c2db36506504c25775ba5ff666e6b8cf702ea80a36298f475bbf5137f051f2153e9f4d761a71990a3b00c30121383640905c38645e91b87284af9b93d20391ac7064b4a562ffa11dccb71b17a22e24d4a6e5fcbf8c8822c3b957d0a09549180e793c9267951aebfd840d2c6bd1812b77a488db45122d2ae0044ae8c1e5b584a7a58cf2abd31970c4e"
+  "signature": "1e8a2ec9a1fa0159d438cdb1a6baed29941a043bb4cbbb03c9821b22a21e0e42c78594787edf853f7b81d79de8caf42f1abfffe9eb62bae5a92d59ec41dc79b40352e4827306d51c49e81cfd785668c5722af7a1d397c333ca81c9641415fb34653b8c235c98b5afea2b656e5af668b0e8415ad7a155015716da6be42abc990e695758dd89972bd0be03eb17720adc57f2e3376610fe0889c06f2a2c3a7afe6389ac09281bffa58f8bb7dfe1a1db64217d029d4e21ca82e173bcc9600865f9d5607a2db9cb2a7fc2a01fc1c06d6e3de7660819abe9118d981301f509c652adf12a8ee81b6975e15127d315b50d6b708c372fed4c5bc0e44a92e83e594897d96ff823aa68485163f6f56667988fda429de7b29c489b1a1a8d3faee8aa9824e09cb91dd6e5b5d59580cadc9981b2c6a5545230d1d173c3cdced7287916bda22531285ee4151fec944a7f83fc8cd02dc571167fc392f0dfc1c8e26834316a17fa8f3b1e7d74975b85cc016e9bebaa15299855a77a9e53e24c07aea0936b08e8c26f"
 }
