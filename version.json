@@ -1,13 +1,17 @@
 {
-  "version": "8.2.1",
-  "build": 44,
-  "date": "2026-12-17T05:29:16Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/44-f02c15d3b326ce1d986051591106b10e4596e23a68c2a792a3606e33bdaa4775.zip",
-  "size": 86868,
-  "sha256": "f02c15d3b326ce1d986051591106b10e4596e23a68c2a792a3606e33bdaa4775",
+  "version": "8.2.2",
+  "build": 45,
+  "date": "2026-12-17T06:17:50Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/45-0152a7eaa41fde6e709ec004c2f9ccbdbd62c6398dfeb3c18046b9a6170ec779.zip",
+  "size": 97287,
+  "sha256": "0152a7eaa41fde6e709ec004c2f9ccbdbd62c6398dfeb3c18046b9a6170ec779",
   "changes": [
-    "Первое обновление через GitHub без переустановки APK"
+    "У каждой планеты свои пейзажи, метеориты и три босса",
+    "В кампании сложность растёт от первого босса к финальному",
+    "Орбитальная арена с 28 боссами в случайном порядке",
+    "Обновлён баланс здоровья боссов во всех режимах",
+    "Новые эффекты восьми боевых умений"
   ],
   "minShell": 43,
-  "signature": "ab2ead79fff3ff949d2e887ceab3861496900ae633153fa7cf356dd461f10783df3d69f38033cd544353c8728ff109fd839c2b371337c62d8fa6350a8835cd9cca778f57775c47f8b410a5dcda4c32a9f00aff26e589f8ca5b51824a5000ff32c1f36a50ce0420c45b7594b09d17973b7f4bab6ed875dc209428334318b39d68d1e0cb508c983a3fd48b29b46af32a280358a5853eb5a43bef841ab4424af982e7b602cd6564cf95a101618e1c1d82c349ead6092c1f4221aa21500ee41218d7aef5228a964cad516bc4900ab05c6293a98da9796b8ffc5c88c50ecad611c64dd7da87fe2fcbcf589b6e4c90015d1760d8f1b26162f7a0ef0c5ec9e2f7cad3e0d3b214c81bdcce1d8ad0247a9114eb75e6369c78615bb5bb7b2043e67ffcff1d6c49408d22a083beeb636dba0f44b2693596aa965cbe999bc01bd375d1dab19b17252fe95092bc3e2ddad76e4d70ff8791d4fe208d59446c8ac5cc26e561f70b1bf5857ebff4f363e8926881c85412f16a116a6a0ffb420d55d92eacd70c1ffe"
+  "signature": "34d8fe05dea5fac6de8882ec4a284113a5b4daf9e4f2a9f3e14be870a20395a7875483e167aec5f8c79a7a9dc7b1781828f98b29ef92b0967a006f1f03e08236181c1d8d123dd3d106b7b21f08a04fa913985dd1c74bf57e181b6fc1339b45e8592f60a07b2625f601ee0a42b609eaef4c17e9c2b4cca095393e1d69bb4ddbafab3459fbfde300db783ab0cce90cf210ff5838f1df1dd051e284a278b5c28822e16d6422110c6c06e724e71a3ebe420bf9f2bf6d772f7617770f403bc842e3764d99b2af154018fd816643d46e620c9957923349ae06abb8e4ede9b73d5b933c06c0f52dd4bfa4b1cc282883db95e5ac0a1d637791540c61024c4abbb90742697c2546a996c33f24357915ca636328e8050ec90246344c7499a60afbde33fd57fa9879d3b0515116e02be032aa19764f8df56847566b75e551f0dd3ddce1068fee6a34156ac9886dbc3bce6c5c1986df9e627bcad169daf05dc6b56a5a20967b3aeae053bde0ba3efa89258d900d139688d273ab70522e57de33077fd6666728"
 }
