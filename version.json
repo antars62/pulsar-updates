@@ -1,16 +1,15 @@
 {
-  "version": "8.2.4",
-  "build": 47,
-  "date": "2026-12-17T07:26:24Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/47-310e468920e8a7b06abdb9387473753a280760ebdbd55974365ef83b6cd964cc.zip",
-  "size": 112969,
-  "sha256": "310e468920e8a7b06abdb9387473753a280760ebdbd55974365ef83b6cd964cc",
+  "version": "8.3.0",
+  "build": 48,
+  "date": "2026-12-17T10:39:04Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/48-afad8d76a4bb04a3911e68cc6241ff82269a13382929c1dc8164edbc8d4d0805.zip",
+  "size": 117882,
+  "sha256": "afad8d76a4bb04a3911e68cc6241ff82269a13382929c1dc8164edbc8d4d0805",
   "changes": [
-    "Три новых боевых умения на 30 секунд — «Комета», «Пульсар» и «Призма».",
-    "Иконки активных умений и таймеры теперь расположены справа над кнопкой «Импульс».",
-    "Обновлены эффекты молнии, мороза, магнита, огня и барьера. Цепная молния выбирает разные цели.",
-    "Сокращены лишние записи сохранений. Исправлены ошибки при паузе, изменении размера экрана и завершении боя."
+    "Мировой рейтинг по очкам карьеры, топ-100 и личное место.",
+    "Уникальные никнеймы и новый экран выбора позывного после «Начать приключение».",
+    "Для подключения рейтинга установите Pulsar-8.3.0.apk поверх игры, не удаляя её."
   ],
-  "minShell": 43,
-  "signature": "1dabef3174510c8c2527c95d37631e82813d695a520b98b0d9c556ba1c173d78aeaba3ea22cd28a2e56b47affe207a7b8f9a69ac2c527c7e2ba10acb798d4742138d3bda8bf6865ac00dff87f69f91d0acd2a84fb384b62de8e28b18e011db70d046d779ce77160166084eb0bd3cf721ebefb3f908574e24f282b82e2cf166588c5a9e3efc0d0cc84793977450a79e8785a4fe632cecdf4d9c6c5b3d944ca00adf945a7051c6c491d4db6b4b6ae4e21b2edad4c7dda97a05a71ba8d2075219522008bb44cccb2e4b55b8006732c0c56c56b4ecc459ed1b519698f02ae7653fad06a0a6d331aeb879f7db941957f7fdeb14915b1ba5faba90f70c9fa7e300568667440185393fb89c779c2f1bbaef1a7116bfdfa51dbaf53be8d368f2987f5434b7bce4f6e3e7d5696113facd775f14920d8158409d26d8903c5f684bc0f4b96827ecf00a734d745712a7ed9c5a09359e22568a89fb92feeba0a003ed0dc0b38543b9024ab58f44206a9e967351a8ffa516188b8b4c18c9c7d016f3b1aa2db53a"
+  "minShell": 50,
+  "signature": "aa361fda168e623d2c957bd3e23b6bc6ee2ebb07d625694712235fcda4bea74cd1407d12fa0fc5fb5c85e22d9cfc269874333b076ef9d0d97ae6c162cc654a1cfb823f7414af64cb860f4f7b723e52ea3c4c5817e6f64937e098cbd50fb89ffd51c3f0e0ae27da6fa0b90127a52541c19fbae3679cf1200dd647b8945dc4f8c6fd68c1d6794e349fe8b8368618c5362650d06ce56695e0857e84534cb8784babc3f48e3e893e6417e1d995ab6cb69ffa869e0282e7ee1d73a3511931fc380fe403c5f6fec74dc982f1ed8172e8188b40fdd79330e158c4efc721feafd0a369102da58e20f31a696390d59416d2503b24ebb8bcc892488bc5e2453590584f6cdd4289057bbbdd455f5744ef41996d6bfbae7e7ed670d06f46e6d3443bf37361e4899f46f50ffe47292a98e34b749f38d653c7e72a3fdaa6a9aa6f75c4213d9ccb2934e6bec53eaefd1357ad363bddd63cc153c9a548fcb0849c1d9f91fd9ada27fb5e6d285210efa930dcc98b1e226a053fc20b7bb1a8bfbb04441d99b46e0b36"
 }
