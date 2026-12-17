@@ -1,15 +1,15 @@
 {
-  "version": "8.4.1",
-  "build": 51,
-  "date": "2026-12-17T15:26:38Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/51-32eef847e933f8a23603dce4c1fb50b5cba7f21c297ddfbb61785e50482f865c.zip",
-  "size": 133598,
-  "sha256": "32eef847e933f8a23603dce4c1fb50b5cba7f21c297ddfbb61785e50482f865c",
+  "version": "8.4.2",
+  "build": 52,
+  "date": "2026-12-17T20:49:09Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/52-ee1965ad059d0e7f2d97e1ce51350f01747c56fa4b0ab5353fa62a39d6d334a5.zip",
+  "size": 137537,
+  "sha256": "ee1965ad059d0e7f2d97e1ce51350f01747c56fa4b0ab5353fa62a39d6d334a5",
   "changes": [
-    "Исправлен сбой при открытии «Мутаций» и повторном запуске игры. Для «Тарана» достаточно одного усиления «Барьер».",
-    "При ошибке отображения восстановленного экрана игра может перейти на паузу или в меню. Баланс мутаций не менялся.",
-    "Обновлены значки очков навыков и боевого опыта."
+    "Лунная шахта с десятью этажами, общим сбором кристаллов и улучшением склада. Уровень старой станции переносится автоматически.",
+    "Лунные ядра за боссов, рейды и испытания недели. Звёздная пыль открывает оформление вагонеток.",
+    "Мутации удалены. Сохранённые бои с открытым экраном мутаций продолжаются с паузы."
   ],
   "minShell": 50,
-  "signature": "1e8a2ec9a1fa0159d438cdb1a6baed29941a043bb4cbbb03c9821b22a21e0e42c78594787edf853f7b81d79de8caf42f1abfffe9eb62bae5a92d59ec41dc79b40352e4827306d51c49e81cfd785668c5722af7a1d397c333ca81c9641415fb34653b8c235c98b5afea2b656e5af668b0e8415ad7a155015716da6be42abc990e695758dd89972bd0be03eb17720adc57f2e3376610fe0889c06f2a2c3a7afe6389ac09281bffa58f8bb7dfe1a1db64217d029d4e21ca82e173bcc9600865f9d5607a2db9cb2a7fc2a01fc1c06d6e3de7660819abe9118d981301f509c652adf12a8ee81b6975e15127d315b50d6b708c372fed4c5bc0e44a92e83e594897d96ff823aa68485163f6f56667988fda429de7b29c489b1a1a8d3faee8aa9824e09cb91dd6e5b5d59580cadc9981b2c6a5545230d1d173c3cdced7287916bda22531285ee4151fec944a7f83fc8cd02dc571167fc392f0dfc1c8e26834316a17fa8f3b1e7d74975b85cc016e9bebaa15299855a77a9e53e24c07aea0936b08e8c26f"
+  "signature": "674465fbb03ee66c7ab828b072f24fee48d0b325191c0f49c775c34d6e2b0681fbe6fa8bc5f62436fc9bbae4f855392d1830a9594ab124623cb7dae3ce635a9d395653cee46aa53ae28e9c2c3901907f374895d844387b7dea74d4fb4dcead47046a4b04cff9d2a5dac860603fbf4d71976af3c388d838dddde5cc030a9549dd5994819e033039491cbdee2965635c46ee9cde87f85e16dc0b2a2e90092beb1be2538c6c44de5b320f6769dab93872db3b9561bd17dcd4f05d0774038bcbff1579bc34ea1ceab162b3e99281806f8a445d2427198cfeb6c5f7013356843cd62ce819cad1d6923d6546ce90f39e417cf2558ebe16542be8ae56b2a2d7b8fe1527327e60d4ae956ed1f85aed256c01eb2eb8d733aaa1df885f9f710a65e742cff47d9edae4b23d692ce20599c945352b2d7b02158844eff85a876a8fabba508a7c97c5ccc70e3acb977e8f0a16bf7c015450696c1752cd2ff5af27266187d1f51b51450419157ae9d6b1c4957218b1553feb1364bf4a0c45ec6f1a99f946d9aba4"
 }
