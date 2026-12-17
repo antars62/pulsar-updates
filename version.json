@@ -1,16 +1,16 @@
 {
-  "version": "8.2.3",
-  "build": 46,
-  "date": "2026-12-17T06:55:46Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/46-f6e48b4463b3cf9f13b372f3a1a0300c6c20777a7074a9a360dfe4e320148286.zip",
-  "size": 110858,
-  "sha256": "f6e48b4463b3cf9f13b372f3a1a0300c6c20777a7074a9a360dfe4e320148286",
+  "version": "8.2.4",
+  "build": 47,
+  "date": "2026-12-17T07:26:24Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/47-310e468920e8a7b06abdb9387473753a280760ebdbd55974365ef83b6cd964cc.zip",
+  "size": 112969,
+  "sha256": "310e468920e8a7b06abdb9387473753a280760ebdbd55974365ef83b6cd964cc",
   "changes": [
-    "Продолжайте бой с паузы во всех девяти режимах. Игра запоминает открытые разделы, а также ход открытия кейса и вращения колеса.",
-    "Боевые умения действуют ограниченное время. Добавлены таймеры и эффекты потери и восстановления жизни.",
-    "У каждого котика появились история, характер и особые способности. Фиолетовые воронки убраны с планет.",
-    "Кейсы открываются сразу после покупки с новой анимацией и звуками. В меню и боях появились новые музыкальные темы."
+    "Три новых боевых умения на 30 секунд — «Комета», «Пульсар» и «Призма».",
+    "Иконки активных умений и таймеры теперь расположены справа над кнопкой «Импульс».",
+    "Обновлены эффекты молнии, мороза, магнита, огня и барьера. Цепная молния выбирает разные цели.",
+    "Сокращены лишние записи сохранений. Исправлены ошибки при паузе, изменении размера экрана и завершении боя."
   ],
   "minShell": 43,
-  "signature": "33ac36957cc922e5eea32f08eba85b517a0019ef00e03badbbd02090c69f41b38a0331626aec75089c1e823100a76a3edbae890e5263289a0085570171b20b3fd65d8223079efdf9499234c07cfa43bbe6c7f9cf8691914455f231668067937a53a75cc09cb1315036dd183ff79f66458b56b90e8c372faec922c14e5c90ffe3be7a0a9a7d44d99f1e3a2e3e999daf3e66d31521b2b4c341ba90a58407117c16de6907468be13fbedbe92e4d6bd376799a151f69feed1709e11b0d74aaa739b10364bc5c3e65ed8f85be7f92d97a022ac5a5281ad8afc9bf40472f92bedf158bd820f2190fca721f60671d0e045e7afa68ad305e9b9c782e2f0d5c0e5ed558c4872b8644c40e43481b7a30b12712dac764681ed432172ff3fe2049e254fb87451af34a3ec175ec602108f9b72723fa9b93f39a48d6fb1eba4ce7be70c9efdc4821bde5289f514e0aa3824b88fdb28e5beb1ded27e95fbe12cd226fc870f60ad90cb2bc6dc4b092a6d19cc9b26320410c248c0e8b84937fcfba6918d7b85a2901"
+  "signature": "1dabef3174510c8c2527c95d37631e82813d695a520b98b0d9c556ba1c173d78aeaba3ea22cd28a2e56b47affe207a7b8f9a69ac2c527c7e2ba10acb798d4742138d3bda8bf6865ac00dff87f69f91d0acd2a84fb384b62de8e28b18e011db70d046d779ce77160166084eb0bd3cf721ebefb3f908574e24f282b82e2cf166588c5a9e3efc0d0cc84793977450a79e8785a4fe632cecdf4d9c6c5b3d944ca00adf945a7051c6c491d4db6b4b6ae4e21b2edad4c7dda97a05a71ba8d2075219522008bb44cccb2e4b55b8006732c0c56c56b4ecc459ed1b519698f02ae7653fad06a0a6d331aeb879f7db941957f7fdeb14915b1ba5faba90f70c9fa7e300568667440185393fb89c779c2f1bbaef1a7116bfdfa51dbaf53be8d368f2987f5434b7bce4f6e3e7d5696113facd775f14920d8158409d26d8903c5f684bc0f4b96827ecf00a734d745712a7ed9c5a09359e22568a89fb92feeba0a003ed0dc0b38543b9024ab58f44206a9e967351a8ffa516188b8b4c18c9c7d016f3b1aa2db53a"
 }
