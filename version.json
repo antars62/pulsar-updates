@@ -1,15 +1,15 @@
 {
-  "version": "8.5.1",
-  "build": 54,
-  "date": "2026-12-17T21:38:04Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/54-94f93a64e2148c9314c600f445ddf356c72894ef3a8b4cedcdad5537072dc16f.zip",
-  "size": 149260,
-  "sha256": "94f93a64e2148c9314c600f445ddf356c72894ef3a8b4cedcdad5537072dc16f",
+  "version": "9.0.0",
+  "build": 55,
+  "date": "2026-12-18T06:13:22Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/55-70244aaf42d979f1971fa39aa683cb4799fe0b39e038468c2ba65038ec683a69.zip",
+  "size": 305811,
+  "sha256": "70244aaf42d979f1971fa39aa683cb4799fe0b39e038468c2ba65038ec683a69",
   "changes": [
-    "Палуба экипажа теперь занимает весь экран. Вместо повторяющихся разделов станции появились места отдыха для котиков.",
-    "Подарок и задание гостя остались на палубе. Для возврата на станцию нажмите стрелку вверху слева.",
-    "В Лунной шахте убран выбор подсветки и расширена кнопка «Назад». Ранее выбранный цвет сохранён."
+    "Пульсар Arcade. Выбирай планету, собирай серии и усиления, охоться за золотыми метеоритами. Остальные режимы собраны в разделе «Режимы».",
+    "Карьера пилота и награды за ранги, новые стили стрельбы, непрерывная Башня и обновлённая станция.",
+    "Мировой рейтинг доступен через рекорд на главном экране. В настройках можно вернуться к классике с общим прогрессом."
   ],
   "minShell": 50,
-  "signature": "66e00d9c62d0a21c43d80a11f72a642dfc0264204f3e9b3ea1f9a8a1e9caa2e33a901274588147492722c35e3e6025fcaa06b95100d7a81a58419b4b25d23bbade7d12cbabc07c841109e55a62362305bcd4bde6876e1d2f5a123450da90bee1b9b03dec18c1720e46625fe125044451c5d57839df4670950b4dc9a3eb76cc7023307bad0090669a3e845765c7c0e020a1ee283aa899e92f2ddb56b8b29f6cebbcf7ca027f7a516c199f94a2c36e595c3cdf277b3c31d7bddeb646ae3b58b7df6868a71c99c810c124165271ecc96e181b2ff678ccdc88df8a912e4695b32d65033b486d278eebb73621ecb33a9da93993b668d3399a999004e745a9c0d5a732a3407cd24493fb9b84de917d965bf20549190a2290ce29d997db3d6df6e0b90205bddfdf2a2d5bc49ea4e1e616c7d8c3e8c0ed333301346f8087c9d44c4b2c8858ab540a58adf04334b80bcf7e0fef04aeb87389acdd8a01878554e81e3b80df85d855018ed8919e26f3b41c6ee75af247e45e9c2bcf5368a2bf17b243db6142"
+  "signature": "5a2dd4673b4679cfa34d04de08cf9bafe3bd96089b13717836c42e62869b358b88cb698943ee5bf40e6901ebbfbf6092d6fb4ba0c316e8ee667fcd8e4a9a959582d2edd5dfcec7b17136746567ebbc7af894fef55d959a5d83bfb0c6526ef7e72926a8fe95f90668aecfb08d98522753cec6ff7069e988dc239f58e3e2798c66d4dc62519cdccd3762e1af1bd6989137fbfb4707c891d3a6890b5c8053f82572aeea5e5bec2d99f0eeb21659b96606cc5b95876698742cb991735b29916f36ff56aeaf40fd6737c6baddb7c9d505f62656a6238769fc7c21c3fec7fd0ed3c95d6c89709833902c776445b642b2f807704b15b16a28602932017df1c252448ac782df25020fbf5c7d317f598bece1b1e890e53aa864f0efd02d201888858b56d8ac7498dc2ef7e0e8b218be49bfeaba32b417ea5e94b996f52fbeff442d661e1c5d572a1f47cbf9e9e9ec5c2ff8f94ce895c2cdab5ffc684429e824a6fac9ca8364a1094c933b354464c466918b646f012b229a4a31410c2a1274f5fc19b0caf6"
 }
