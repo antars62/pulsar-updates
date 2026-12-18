@@ -1,15 +1,15 @@
 {
-  "version": "9.0.0",
-  "build": 55,
-  "date": "2026-12-18T06:13:22Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/55-70244aaf42d979f1971fa39aa683cb4799fe0b39e038468c2ba65038ec683a69.zip",
-  "size": 305811,
-  "sha256": "70244aaf42d979f1971fa39aa683cb4799fe0b39e038468c2ba65038ec683a69",
+  "version": "9.1.0",
+  "build": 56,
+  "date": "2026-12-18T11:45:33Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/56-e227a852b37b6eff28cdd8def1c4201be016686b9d51cf05c313aa697a0a5cf3.zip",
+  "size": 310749,
+  "sha256": "e227a852b37b6eff28cdd8def1c4201be016686b9d51cf05c313aa697a0a5cf3",
   "changes": [
-    "Пульсар Arcade. Выбирай планету, собирай серии и усиления, охоться за золотыми метеоритами. Остальные режимы собраны в разделе «Режимы».",
-    "Карьера пилота и награды за ранги, новые стили стрельбы, непрерывная Башня и обновлённая станция.",
-    "Мировой рейтинг доступен через рекорд на главном экране. В настройках можно вернуться к классике с общим прогрессом."
+    "В Аркаде и Классике выбирайте одно из трёх случайных усилений. Все 11 умений получают эволюцию на пятом уровне.",
+    "Получайте опыт за уничтожение целей, улучшайте умения после боссов, этапов Бездны и каждых двух этажей Башни. В хардкоре выбор даёт сразу два уровня.",
+    "Во всех кейсах можно выбрать бонусную награду из случайных карточек."
   ],
   "minShell": 50,
-  "signature": "5a2dd4673b4679cfa34d04de08cf9bafe3bd96089b13717836c42e62869b358b88cb698943ee5bf40e6901ebbfbf6092d6fb4ba0c316e8ee667fcd8e4a9a959582d2edd5dfcec7b17136746567ebbc7af894fef55d959a5d83bfb0c6526ef7e72926a8fe95f90668aecfb08d98522753cec6ff7069e988dc239f58e3e2798c66d4dc62519cdccd3762e1af1bd6989137fbfb4707c891d3a6890b5c8053f82572aeea5e5bec2d99f0eeb21659b96606cc5b95876698742cb991735b29916f36ff56aeaf40fd6737c6baddb7c9d505f62656a6238769fc7c21c3fec7fd0ed3c95d6c89709833902c776445b642b2f807704b15b16a28602932017df1c252448ac782df25020fbf5c7d317f598bece1b1e890e53aa864f0efd02d201888858b56d8ac7498dc2ef7e0e8b218be49bfeaba32b417ea5e94b996f52fbeff442d661e1c5d572a1f47cbf9e9e9ec5c2ff8f94ce895c2cdab5ffc684429e824a6fac9ca8364a1094c933b354464c466918b646f012b229a4a31410c2a1274f5fc19b0caf6"
+  "signature": "913e4a5765821c53024d3f7f607b93420bf4c4de8467f23dd9a549e2606db293264840b9db25000e3a89dbc2acd66ab6d837e3fd1a84dec32698bfd1cd12a299c0b125df9e08d2086e66a0e50255743b69ee80af9f8cc065d94e1d89af2caad67871d8cede1abee8e2acc173fa8adf8017a2f76cfd9d088321538640b4a12b771664cda07d0b855313b71b61ab372f959dd895c72c94d374aaf51617cd4dee613f6b17eca998d8191910f49f5c18bfb8db74e3f6827d17fbe4fbc4a663aa5210c521c9e5e7c37d4c5e2afe5d88129c061dca6ad78fb5f1794a2ad28a1b71c36ce284b626ad84e9da7a7a0b36aa889f6399f62868b81fffe0659072fb9be6aa607faae0bb546dcd89765ccdf8cb6c7bf88ee7314735a4f4558941583909df6235ff1458ebe074342e8ee3f6ab5cbce032316f229bd22af32cab425cbe15c0b280120c57f89593ca9ad562f5d5e779e2ea3e0d2edf09393cabe209a253fb52c56880df80737c64100def5ee4cb69185074cabb2b082d95f65b86fdb4b92785f572"
 }
