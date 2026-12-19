@@ -1,14 +1,18 @@
 {
-  "version": "9.2.1",
-  "build": 58,
-  "date": "2026-12-19T13:41:05Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/58-2714177473e1ce85195b4ddb5ba14874c222311dc1de8acacd1292116084c556.zip",
-  "size": 339324,
-  "sha256": "2714177473e1ce85195b4ddb5ba14874c222311dc1de8acacd1292116084c556",
+  "version": "9.2.2",
+  "build": 59,
+  "date": "2026-12-19T20:33:06Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/59-d019a83b4a7aaa500a727bbef65061d5ddbcebb382372956d2ea2303e7e0b8be.zip",
+  "size": 362437,
+  "sha256": "d019a83b4a7aaa500a727bbef65061d5ddbcebb382372956d2ea2303e7e0b8be",
   "changes": [
-    "В новом главном меню появились анимированные кнопки с иконками.",
-    "В мировом рейтинге вы видите своего котика в выбранном наряде. Смена наряда пока видна только вам."
+    "У каждой планеты свои атаки и анимация прибытия. Байт поможет освоиться в бою.",
+    "Обновлены сложность полётов, получение боевого опыта и меню паузы.",
+    "У каждого котика свои уровни и стили развития. Открытые эволюции можно менять бесплатно.",
+    "Упрощены меню котиков и усиление экипировки.",
+    "Изменены цены и награды. Котиков и наряды из кейсов можно купить за кристаллы.",
+    "Все восемь кейсов получили новые анимации. Кейс нарядов даёт один из десяти комплектов без повторов за 950 кристаллов."
   ],
   "minShell": 50,
-  "signature": "8b5c73abeeb59d317e6eeddcd1ddc6bef34e92a7d721a2515f0a34b06691e2cea232c077793949bd68fc7dd9322f6cd40b3c844a886678def62d99fcc689ef9f49d7e3dd7db3c50ff8352b9b2a4e932f3eea4bc663eb0e57189039d9a14ffa4ffbf0b44fced4943677dce8a9314386dc5e5748b47dd6b5d15b53d0892548b2d6bb03257389a4bc42fd38ec85e36663ed1adc409a8b04358fd05b19b69842c28262721442e6d87c3bdcd6cf7866e253152569bddbeb02b8316c1ea4e7e0db18a8c4009ac907dbd8bf57830bfbdd6e3b7a57ccb7ef7445382eff65a14da94a06da19fc0ca0e4a45fc1143c50f907c5823a7fdf6db028f89840f3f57d99a8afa820b53b268b9a860d99b479113dfaadbf12f88c3a42ded710702f5bffccf8e932b569b57934c13ca6ffed6fc47770e55b0c9c153171fd36a539c1d051facfd57b31fff6ec4964821c4842de664afde7e215e59122a07ee442c0ee6027233565593c632f89746b81208b230da145b9fce64d944f1a5c9be686cdacfe3c0e2042685b"
+  "signature": "a5a6006a51b833a4ee21d1fd5b65d3008ef2b266a443bbfefe01f7f5256761ff2f4aee2d16a6f59827124e25cb58fb6545324053606ccfaec285cd1a1cbd228777583faf5a2a8500770cb4907dc244154956cc7f656c1e0124d9e50d8af60d8de44a53c70c2d2818a77221a92d62f8cfa009e256b56697dfbb9c1857549627d89d2bbc72e9b9b9fc71ad949c87e9d0c51ec09a146009ac6d89a1ed56ea5e3ed2e0865f4fb2b6bc84a092d17531bfee7228b1c19cb3a9d8fe1584b0771c4e0fef270e3de33c3d97dde121bc215760ff73f978a0c4bc6e383018a7d17ffde1d45be6858b617c1749b37dbac1c15e08909f804ebfedc7358de243fe725696a57bc54a489917446404291be53a88351e242c46a916bb82cfb4eb3750c727acdedae793de8ab9973a91ef79610e3d89de85cd93f2bdd01f8fc86823f7e962d14ff6dd0d9978c3049893fffda93a075f33aaaba91d87d227f4f950f47237145c3d41551721d414f4e1575fd80430c7a0b352003094e000d8f3d1fb7535ada5b41063f1"
 }
