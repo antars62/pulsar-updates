@@ -1,18 +1,14 @@
 {
-  "version": "9.2.0",
-  "build": 57,
-  "date": "2026-12-19T13:18:21Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/57-e36125340a8d52f49bf201797d22ebf97229172e0858dd02e2092caf86f4a981.zip",
-  "size": 338124,
-  "sha256": "e36125340a8d52f49bf201797d22ebf97229172e0858dd02e2092caf86f4a981",
+  "version": "9.2.1",
+  "build": 58,
+  "date": "2026-12-19T13:41:05Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/58-2714177473e1ce85195b4ddb5ba14874c222311dc1de8acacd1292116084c556.zip",
+  "size": 339324,
+  "sha256": "2714177473e1ce85195b4ddb5ba14874c222311dc1de8acacd1292116084c556",
   "changes": [
-    "Обновлены планеты и выбор этапов. На каждой планете вас ждёт усиленный босс.",
-    "Боевые навыки теперь открываются за опыт. На выбор выпадают случайные усиления.",
-    "Кампания доступна из главного меню, Аркада — в разделе режимов.",
-    "20 котиков, 20 питомцев и 58 комплектов в обновлённом гардеробе.",
-    "В полёте остался один питомец. Бонусы сохранены в тактике экипажа.",
-    "Артефакты переехали в экипировку. Добавлена вибрация при уничтожении целей."
+    "В новом главном меню появились анимированные кнопки с иконками.",
+    "В мировом рейтинге вы видите своего котика в выбранном наряде. Смена наряда пока видна только вам."
   ],
   "minShell": 50,
-  "signature": "8dc58e01c666f92c6a584db86ce9f97a4fe06e950394a037934772c1828a7820e3c57138015c0b12319b24b3af812d99dbac4340c311ceaad376ac7fbf70676bbba8f71fe74ef4ac4ab64921fb90eb4ebd1e80f22c856f7d27d90ca86e328abad03db50ee85efca1887c0ec91fa96b38c834ff62334a8b6f63228caac8cec5a4ce1c7ed7784e3885c0cd20aec9c3f36f41c179218652ddbde3fee9eca32fa2827626f9301dffd7a82c1b84880a475bed63de104cc0ab0c1dd3d2a197d160fba3a44eedf5505c41449267ca07879e075b53a0c30a1e69b17820f6d1e47c7ce2e9e191d0f0bed863970f7d477c6849085b8654ca333c4fa4d80d1f8f4d9f23b060f30c042d99136cf9595d78c2c8ccc52b76fdb61146f63ea59914a185ddbf9b73a3ae55d4fdb84a4b55fe92614f9d9340e49967d76732fb531d6e71391a253bf17414c1b4ed2a01922fede29c5f452a848b7e850eb8f626ae6af39f6dad95afaa72e87020b8656192bcf7e4212b8ad65ffb934749eba23dd15c474c5867b228b0"
+  "signature": "8b5c73abeeb59d317e6eeddcd1ddc6bef34e92a7d721a2515f0a34b06691e2cea232c077793949bd68fc7dd9322f6cd40b3c844a886678def62d99fcc689ef9f49d7e3dd7db3c50ff8352b9b2a4e932f3eea4bc663eb0e57189039d9a14ffa4ffbf0b44fced4943677dce8a9314386dc5e5748b47dd6b5d15b53d0892548b2d6bb03257389a4bc42fd38ec85e36663ed1adc409a8b04358fd05b19b69842c28262721442e6d87c3bdcd6cf7866e253152569bddbeb02b8316c1ea4e7e0db18a8c4009ac907dbd8bf57830bfbdd6e3b7a57ccb7ef7445382eff65a14da94a06da19fc0ca0e4a45fc1143c50f907c5823a7fdf6db028f89840f3f57d99a8afa820b53b268b9a860d99b479113dfaadbf12f88c3a42ded710702f5bffccf8e932b569b57934c13ca6ffed6fc47770e55b0c9c153171fd36a539c1d051facfd57b31fff6ec4964821c4842de664afde7e215e59122a07ee442c0ee6027233565593c632f89746b81208b230da145b9fce64d944f1a5c9be686cdacfe3c0e2042685b"
 }
