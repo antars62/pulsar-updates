@@ -1,15 +1,18 @@
 {
-  "version": "9.1.0",
-  "build": 56,
-  "date": "2026-12-18T11:45:33Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/56-e227a852b37b6eff28cdd8def1c4201be016686b9d51cf05c313aa697a0a5cf3.zip",
-  "size": 310749,
-  "sha256": "e227a852b37b6eff28cdd8def1c4201be016686b9d51cf05c313aa697a0a5cf3",
+  "version": "9.2.0",
+  "build": 57,
+  "date": "2026-12-19T13:18:21Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/57-e36125340a8d52f49bf201797d22ebf97229172e0858dd02e2092caf86f4a981.zip",
+  "size": 338124,
+  "sha256": "e36125340a8d52f49bf201797d22ebf97229172e0858dd02e2092caf86f4a981",
   "changes": [
-    "В Аркаде и Классике выбирайте одно из трёх случайных усилений. Все 11 умений получают эволюцию на пятом уровне.",
-    "Получайте опыт за уничтожение целей, улучшайте умения после боссов, этапов Бездны и каждых двух этажей Башни. В хардкоре выбор даёт сразу два уровня.",
-    "Во всех кейсах можно выбрать бонусную награду из случайных карточек."
+    "Обновлены планеты и выбор этапов. На каждой планете вас ждёт усиленный босс.",
+    "Боевые навыки теперь открываются за опыт. На выбор выпадают случайные усиления.",
+    "Кампания доступна из главного меню, Аркада — в разделе режимов.",
+    "20 котиков, 20 питомцев и 58 комплектов в обновлённом гардеробе.",
+    "В полёте остался один питомец. Бонусы сохранены в тактике экипажа.",
+    "Артефакты переехали в экипировку. Добавлена вибрация при уничтожении целей."
   ],
   "minShell": 50,
-  "signature": "913e4a5765821c53024d3f7f607b93420bf4c4de8467f23dd9a549e2606db293264840b9db25000e3a89dbc2acd66ab6d837e3fd1a84dec32698bfd1cd12a299c0b125df9e08d2086e66a0e50255743b69ee80af9f8cc065d94e1d89af2caad67871d8cede1abee8e2acc173fa8adf8017a2f76cfd9d088321538640b4a12b771664cda07d0b855313b71b61ab372f959dd895c72c94d374aaf51617cd4dee613f6b17eca998d8191910f49f5c18bfb8db74e3f6827d17fbe4fbc4a663aa5210c521c9e5e7c37d4c5e2afe5d88129c061dca6ad78fb5f1794a2ad28a1b71c36ce284b626ad84e9da7a7a0b36aa889f6399f62868b81fffe0659072fb9be6aa607faae0bb546dcd89765ccdf8cb6c7bf88ee7314735a4f4558941583909df6235ff1458ebe074342e8ee3f6ab5cbce032316f229bd22af32cab425cbe15c0b280120c57f89593ca9ad562f5d5e779e2ea3e0d2edf09393cabe209a253fb52c56880df80737c64100def5ee4cb69185074cabb2b082d95f65b86fdb4b92785f572"
+  "signature": "8dc58e01c666f92c6a584db86ce9f97a4fe06e950394a037934772c1828a7820e3c57138015c0b12319b24b3af812d99dbac4340c311ceaad376ac7fbf70676bbba8f71fe74ef4ac4ab64921fb90eb4ebd1e80f22c856f7d27d90ca86e328abad03db50ee85efca1887c0ec91fa96b38c834ff62334a8b6f63228caac8cec5a4ce1c7ed7784e3885c0cd20aec9c3f36f41c179218652ddbde3fee9eca32fa2827626f9301dffd7a82c1b84880a475bed63de104cc0ab0c1dd3d2a197d160fba3a44eedf5505c41449267ca07879e075b53a0c30a1e69b17820f6d1e47c7ce2e9e191d0f0bed863970f7d477c6849085b8654ca333c4fa4d80d1f8f4d9f23b060f30c042d99136cf9595d78c2c8ccc52b76fdb61146f63ea59914a185ddbf9b73a3ae55d4fdb84a4b55fe92614f9d9340e49967d76732fb531d6e71391a253bf17414c1b4ed2a01922fede29c5f452a848b7e850eb8f626ae6af39f6dad95afaa72e87020b8656192bcf7e4212b8ad65ffb934749eba23dd15c474c5867b228b0"
 }
