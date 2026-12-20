@@ -1,16 +1,13 @@
 {
-  "version": "9.2.5",
-  "build": 62,
-  "date": "2026-12-20T14:17:40Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/62-4faa99a6dd9843c3cde57e44fa8da7cd0b96ac0b6e20d3d596a763f925ec2e65.zip",
-  "size": 376337,
-  "sha256": "4faa99a6dd9843c3cde57e44fa8da7cd0b96ac0b6e20d3d596a763f925ec2e65",
+  "version": "9.2.6",
+  "build": 63,
+  "date": "2026-12-20T14:26:00Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/63-84fb983983ef76b7696d8f7866d4557bae7edcdc6c8736e408e942db40ec7589.zip",
+  "size": 376940,
+  "sha256": "84fb983983ef76b7696d8f7866d4557bae7edcdc6c8736e408e942db40ec7589",
   "changes": [
-    "На всех 30 планетах появились группы хрупких метеоритов и монстров. Пробивай их залпом и собирай серии разрушений!",
-    "Волны растут плавнее. На Умбре появился дополнительный щит, а на Ноктюрне и Рассвете стало проще уклоняться.",
-    "Перед обучением можно выбрать ник. Байт покажет, как применять рывок и импульс.",
-    "Обновлён мировой рейтинг. Без сети видны последние сохранённые места."
+    "Исправлено обрезание нижних кнопок системной панелью Android в обоих интерфейсах."
   ],
   "minShell": 50,
-  "signature": "3d37508892270bcbe63616df853f43d3c4bb080cf1baba5c4620adc0b561933325778cd92f3efa65cbfe4f6a48979b2c0d50843a19ecb82e7293c27173463addb8c4ac756f09c8888de3213c324fe33e30b474addc4a9b7b429d644481018197f1d3d34e0ef9e55736abf1a3d0ea2d53fc4c76693c3304e0bac59c30765829bfc3b7c191ad4363838122b8f1262218923f7f545a1b73ea865755a594a5bd32a5eeb55cebd7674bb30f046f56030682b7048c3671b5eaaa99a4dbe4a810a6058db7400de59992ced780a82dadf376f1db31fb886ecbae8d67cfe1e564cc0397caf1367d08e1ebad364fe9b099cfdc2203d0f6728a9926e5898915a926d49340f325d77e4f5cdd056a558ba60fd310a03b7b495c0241524f04079acab921af529c458873f34efef52df988f950e47ef5a8f387cf686c672a38c1dbe3bd27ee86ee75251911577ebc023e7da16082a8f5c82f40944c5e133c6c506b2bf76d9e68094d7d862eea7818ee8cb18f479286ac4f8b641d9bb8be5f7c90e0e8cf0369d0e1"
+  "signature": "5bc42eaf81be5d73a5d9e6f0e06160a4644387814e361188fa4dea6bdacfe288e25fc823ef2ed55623aa2811b0ff3031b53becc8d999c78ff863444b0b58e383c0e29987a475ddf3e7b21f61b09fca7f6c14efd4fe5275adacadee4e3f0a07ef47b1105d2e0c8ecf3d838838bde38c397802fdb0b9b20c95d2f17e9fe6225bff7a1f53c90cc6ab579553bc019d0b37f5cafc1f8b93bb253bbeeca60ac89032934e7180563ce14952bc7f87f63be2d58bcc374c89b24224c28b28ba87fa35b2b9eea0cb3abbd3008bfe6e50117f92f42023a3fc2589fc07714159df61f5312d9fd5dd0729e5e4e8614fef916871c114e478e0841c97df2d8fd973b48a47a07a9a39e877ddaeeb2fcce95423a2f30110978884e85253101eaf0cd8b5a57dc402fa2b714fbf37c3e5b6fc40977586c952957629d20e3f6ff6659d3c997a0e88248ffa1e149c481142c8d9ebcd670cd61fda2e6129a40ad7666c0e3ca6e769417dcb3861b7c8b58ff924283ae8a81bc6801aa237ec9457f1c3014ebcc02eab0ecc50"
 }
