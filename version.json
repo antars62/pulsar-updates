@@ -1,19 +1,13 @@
 {
-  "version": "9.2.7",
-  "build": 64,
-  "date": "2026-12-20T19:30:32Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/64-2bfc8e782b27d49d8922449783bbaed529aee54113ac481409512f93a8efbe08.zip",
-  "size": 393679,
-  "sha256": "2bfc8e782b27d49d8922449783bbaed529aee54113ac481409512f93a8efbe08",
+  "version": "9.2.8",
+  "build": 65,
+  "date": "2026-12-20T19:38:16Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/65-be9908f5600c9bf09d564f9d2f6317e18273db2f1d5021304da113f0b5f20d22.zip",
+  "size": 397337,
+  "sha256": "be9908f5600c9bf09d564f9d2f6317e18273db2f1d5021304da113f0b5f20d22",
   "changes": [
-    "Профиль пилота с личным ID, статистикой и подарками. Нажми на аватар в левом верхнем углу.",
-    "Кнопка «Играть» запускает текущий этап с начала. Карта доступна в разделе «Уровни».",
-    "У 20 котиков появились личные стили атаки, защиты и манёвра. Сохранены заработанные уровни.",
-    "В гардеробе 20 новых нарядов, три из них бесплатны.",
-    "Метеоритный ливень и залпы нарастают по ходу боя. На первых планетах дольше помогает учебный щит.",
-    "В Забытых мирах усилены боссы и волны. Награда за первое прохождение этапа выросла до 45 кристаллов.",
-    "Сохрани новый код переноса, чтобы восстановить профиль и подарки на другом устройстве. Храни код в тайне."
+    "Техническое обновление."
   ],
   "minShell": 50,
-  "signature": "233ca779e9aaf167e6a6ccaf62a70a2ee02115544f0961fb32b49a0d3b8a445769d11794c27aed3df7c1bf25c26e2b27ebbe9d77ce049ca13fb2cd939065bd9283aead477b6421ca7e201056526d2c2f58a89b5a90beb7affdb81fe1467b5a0e753bcd9f84b7d6dca139c2193d65cdb7d578fc94f658e8d9eb2f2c5f859a849f6f12ffe10fe7cd0287a90de64c99e6ca6510bc0f8c62562869ebdb8a77c92852c573b2a9f6eaa2f8f0c050a6e0aaaee3ca019342256c21ef7f39de64f29557e71bd0eb28481c29079a5e80b449fb5efa19b6a3222bfffc9fa060c18ce1fb74b4b4535b01ac4c162f307b58fb44d495b8fd70229486deeb17b8d7899f30365be30eebf9b97a7a7690b660aa1a34f29ff8c58aefa4ef22c7305c5240f2523b4c91c63db6a4ae8c1210dcce2a946888e9c771f3929a4ab753e7c2a3761802ce934b25d6f4aee1f143f55960e2355f84ffc184ebe4e1b2223422d0c61cafcfe5ad2a7d73ad6f4b1419380c8c19d571fc8649292d60cbb179084834773afd388db107"
+  "signature": "777a73443c6f74766549330e54cd81f32c16328d7b744184d23692acddf4d75aae3d75ec606eeb70dd6b35b1f53840bcf2959f7fb7801b5ff75492d77f933cbbf1e649763f559a09f0a96d69286b224feac529c1541946b484d56da0750d6d202bbc9ff2cfbd958e3bc5e37e11c2443df3606574f11ec76e2dbb696c7ef0d3383911c152a1a66c0f5b662adbb5cb0076e8692e9c5e9b6cf03dd23a359f081a396ceb976c4650b315e66373c86b745a56327f548b103d79cfc1afd904b6063555056d1ef729413bc96123b76ea4cdca63f7fa16fe25e0944704e27c6f883c08590879422ef46168c88c78314b3f6df334dee9292ff1f56feb266556cfc503624ae8e200c2922b09d9d8095ae83c13618f6b65febeeb5daf49ea7cb40133e6882dcc872d71af1a394d5861c60aa11aed830b394944d1cb098a625241d026211e2de1a068c2da72c6d97f635e4519af49259c254788c61a391ff06ef890d925a38072dc976f8647ee46f01f602a059f451ac5df854f51707e6d48391a11c0a4ebda"
 }
