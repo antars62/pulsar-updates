@@ -1,18 +1,17 @@
 {
-  "version": "9.2.2",
-  "build": 59,
-  "date": "2026-12-19T20:33:06Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/59-d019a83b4a7aaa500a727bbef65061d5ddbcebb382372956d2ea2303e7e0b8be.zip",
-  "size": 362437,
-  "sha256": "d019a83b4a7aaa500a727bbef65061d5ddbcebb382372956d2ea2303e7e0b8be",
+  "version": "9.2.3",
+  "build": 60,
+  "date": "2026-12-20T08:33:12Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/60-df49da68d4b0a6e94beae2b3a39805e4d2c9ae45c9ce579a0cc9b28be39623f7.zip",
+  "size": 370487,
+  "sha256": "df49da68d4b0a6e94beae2b3a39805e4d2c9ae45c9ce579a0cc9b28be39623f7",
   "changes": [
-    "У каждой планеты свои атаки и анимация прибытия. Байт поможет освоиться в бою.",
-    "Обновлены сложность полётов, получение боевого опыта и меню паузы.",
-    "У каждого котика свои уровни и стили развития. Открытые эволюции можно менять бесплатно.",
-    "Упрощены меню котиков и усиление экипировки.",
-    "Изменены цены и награды. Котиков и наряды из кейсов можно купить за кристаллы.",
-    "Все восемь кейсов получили новые анимации. Кейс нарядов даёт один из десяти комплектов без повторов за 950 кристаллов."
+    "Байт поможет освоиться и начать первый полёт.",
+    "Новые волны монстров, метеориты пяти размеров и плавный разгон стрельбы.",
+    "Случайные боссы планет, шкала приближения с портретом и новые эффекты атак.",
+    "Три базовые жизни. Боевой опыт начисляется вдвое медленнее.",
+    "Бонусы комнат сохранены в разделе «Добыча»."
   ],
   "minShell": 50,
-  "signature": "a5a6006a51b833a4ee21d1fd5b65d3008ef2b266a443bbfefe01f7f5256761ff2f4aee2d16a6f59827124e25cb58fb6545324053606ccfaec285cd1a1cbd228777583faf5a2a8500770cb4907dc244154956cc7f656c1e0124d9e50d8af60d8de44a53c70c2d2818a77221a92d62f8cfa009e256b56697dfbb9c1857549627d89d2bbc72e9b9b9fc71ad949c87e9d0c51ec09a146009ac6d89a1ed56ea5e3ed2e0865f4fb2b6bc84a092d17531bfee7228b1c19cb3a9d8fe1584b0771c4e0fef270e3de33c3d97dde121bc215760ff73f978a0c4bc6e383018a7d17ffde1d45be6858b617c1749b37dbac1c15e08909f804ebfedc7358de243fe725696a57bc54a489917446404291be53a88351e242c46a916bb82cfb4eb3750c727acdedae793de8ab9973a91ef79610e3d89de85cd93f2bdd01f8fc86823f7e962d14ff6dd0d9978c3049893fffda93a075f33aaaba91d87d227f4f950f47237145c3d41551721d414f4e1575fd80430c7a0b352003094e000d8f3d1fb7535ada5b41063f1"
+  "signature": "5711c71c0ae98bf438e3012504fd445b7a5211e691e0866bd87408c2dd0e83f009d895d1001938230971c7cdbeee9c02ed477d31f727a5b46de3a58a4cd13f74f7c4ce553d3015ac69083bd713901c2410f1d70303422a73926fb22d3cf45c2152f58151352dfd1b149281392fb4aee6b135098e1c92fd486b0b863c48461b240dd15291d105c1c4f1f7914e86f0c9af5332e8c929b95561990f8638097a14fbed00042b9fcb246e8bac55911af7d3e2587103f37ff653c73638bc951b4cf35c9b7b183e90825fef2af0bb67aeee07861c4bcc1e41f1e4b14ed7b62b3e5b5a3bef459376b76413dda380a372ee22da5a40ade9a8761657204ce6bf3efd8415f76d18114e1a0351d8fbbc9b2290925d1ba802aab8d472d7675cfbe77f75b8827a0b76a148ba48754dcb00d9c58179ce347df94db8919dbe7be0b8cde7626cdbf195dce9da001a4b059684cbf957d5fc8c136f9e4dea8176ebf463a466485f46b9341f410c6524aefa99f5f214afeec4af1d27826bd5d7271206fdc4f2b5ab6c1f"
 }
