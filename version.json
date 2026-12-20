@@ -1,15 +1,16 @@
 {
-  "version": "9.2.4",
-  "build": 61,
-  "date": "2026-12-20T08:48:32Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/61-42703637a62ab55dea00c38edc81d8eb0a8a4aa5ba6720cccdff8f279b330dbc.zip",
-  "size": 371815,
-  "sha256": "42703637a62ab55dea00c38edc81d8eb0a8a4aa5ba6720cccdff8f279b330dbc",
+  "version": "9.2.5",
+  "build": 62,
+  "date": "2026-12-20T14:17:40Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/62-4faa99a6dd9843c3cde57e44fa8da7cd0b96ac0b6e20d3d596a763f925ec2e65.zip",
+  "size": 376337,
+  "sha256": "4faa99a6dd9843c3cde57e44fa8da7cd0b96ac0b6e20d3d596a763f925ec2e65",
   "changes": [
-    "На Лире сохранена прежняя сложность. Со второй планеты монстры и метеориты стали прочнее.",
-    "Волны постепенно растут от ×1,5 до ×3. В Забытых мирах действует множитель ×3.",
-    "С шестого этапа и в Забытых мирах боевой опыт начисляется вдвое медленнее. Дополнительные цели дают очки без опыта."
+    "На всех 30 планетах появились группы хрупких метеоритов и монстров. Пробивай их залпом и собирай серии разрушений!",
+    "Волны растут плавнее. На Умбре появился дополнительный щит, а на Ноктюрне и Рассвете стало проще уклоняться.",
+    "Перед обучением можно выбрать ник. Байт покажет, как применять рывок и импульс.",
+    "Обновлён мировой рейтинг. Без сети видны последние сохранённые места."
   ],
   "minShell": 50,
-  "signature": "67966a6c64ebd9892eb730ba5c7be093bbfd2e25dd68dee67f801f4a332ab2bc0e17714bc1f1f84b49c1266d47b6daf9156391b065e86ff81eb6cacd0a5b939a1121d7daf6241be69a8b1bfd195e6c7a206b3cf38e65e138589c611de3928db25fb9ae80f2679ba775e6ca4bafbd15e4a14b3c50700f5150f756e2150fcb12869bdeb7e6ce6c16c9c22bd276d4705804d56d8c84f698e6597aede255aaafec973807dc48bffdf577e8337360dbff638181d364dc6657062cd4c1a189a658a7c01703141a83845c34182c1f96267f9301094fd01517bd59e64bdad86560de413154d727bab59222789b75e67e0362394d2a5ef3a8b81a08b9d37da71440dee265434cea367af574a7c011189255946902b8cc4921780ff0bc70460a2c280fda0eedbd2a7757379f4a79ae5dcf970a766cafe8d0fb612bc6249f0882a532b1acacd1fb82b55c7dbe9609c6dbd2c6c6a770125f3e36f0a6fb2d29a50aea0ce0583ed3c23c8d42a682c4ffff8d5b85e46862dd76b612ac27a0f512e388a6867668e8"
+  "signature": "3d37508892270bcbe63616df853f43d3c4bb080cf1baba5c4620adc0b561933325778cd92f3efa65cbfe4f6a48979b2c0d50843a19ecb82e7293c27173463addb8c4ac756f09c8888de3213c324fe33e30b474addc4a9b7b429d644481018197f1d3d34e0ef9e55736abf1a3d0ea2d53fc4c76693c3304e0bac59c30765829bfc3b7c191ad4363838122b8f1262218923f7f545a1b73ea865755a594a5bd32a5eeb55cebd7674bb30f046f56030682b7048c3671b5eaaa99a4dbe4a810a6058db7400de59992ced780a82dadf376f1db31fb886ecbae8d67cfe1e564cc0397caf1367d08e1ebad364fe9b099cfdc2203d0f6728a9926e5898915a926d49340f325d77e4f5cdd056a558ba60fd310a03b7b495c0241524f04079acab921af529c458873f34efef52df988f950e47ef5a8f387cf686c672a38c1dbe3bd27ee86ee75251911577ebc023e7da16082a8f5c82f40944c5e133c6c506b2bf76d9e68094d7d862eea7818ee8cb18f479286ac4f8b641d9bb8be5f7c90e0e8cf0369d0e1"
 }
