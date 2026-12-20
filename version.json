@@ -1,17 +1,15 @@
 {
-  "version": "9.2.3",
-  "build": 60,
-  "date": "2026-12-20T08:33:12Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/60-df49da68d4b0a6e94beae2b3a39805e4d2c9ae45c9ce579a0cc9b28be39623f7.zip",
-  "size": 370487,
-  "sha256": "df49da68d4b0a6e94beae2b3a39805e4d2c9ae45c9ce579a0cc9b28be39623f7",
+  "version": "9.2.4",
+  "build": 61,
+  "date": "2026-12-20T08:48:32Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/61-42703637a62ab55dea00c38edc81d8eb0a8a4aa5ba6720cccdff8f279b330dbc.zip",
+  "size": 371815,
+  "sha256": "42703637a62ab55dea00c38edc81d8eb0a8a4aa5ba6720cccdff8f279b330dbc",
   "changes": [
-    "Байт поможет освоиться и начать первый полёт.",
-    "Новые волны монстров, метеориты пяти размеров и плавный разгон стрельбы.",
-    "Случайные боссы планет, шкала приближения с портретом и новые эффекты атак.",
-    "Три базовые жизни. Боевой опыт начисляется вдвое медленнее.",
-    "Бонусы комнат сохранены в разделе «Добыча»."
+    "На Лире сохранена прежняя сложность. Со второй планеты монстры и метеориты стали прочнее.",
+    "Волны постепенно растут от ×1,5 до ×3. В Забытых мирах действует множитель ×3.",
+    "С шестого этапа и в Забытых мирах боевой опыт начисляется вдвое медленнее. Дополнительные цели дают очки без опыта."
   ],
   "minShell": 50,
-  "signature": "5711c71c0ae98bf438e3012504fd445b7a5211e691e0866bd87408c2dd0e83f009d895d1001938230971c7cdbeee9c02ed477d31f727a5b46de3a58a4cd13f74f7c4ce553d3015ac69083bd713901c2410f1d70303422a73926fb22d3cf45c2152f58151352dfd1b149281392fb4aee6b135098e1c92fd486b0b863c48461b240dd15291d105c1c4f1f7914e86f0c9af5332e8c929b95561990f8638097a14fbed00042b9fcb246e8bac55911af7d3e2587103f37ff653c73638bc951b4cf35c9b7b183e90825fef2af0bb67aeee07861c4bcc1e41f1e4b14ed7b62b3e5b5a3bef459376b76413dda380a372ee22da5a40ade9a8761657204ce6bf3efd8415f76d18114e1a0351d8fbbc9b2290925d1ba802aab8d472d7675cfbe77f75b8827a0b76a148ba48754dcb00d9c58179ce347df94db8919dbe7be0b8cde7626cdbf195dce9da001a4b059684cbf957d5fc8c136f9e4dea8176ebf463a466485f46b9341f410c6524aefa99f5f214afeec4af1d27826bd5d7271206fdc4f2b5ab6c1f"
+  "signature": "67966a6c64ebd9892eb730ba5c7be093bbfd2e25dd68dee67f801f4a332ab2bc0e17714bc1f1f84b49c1266d47b6daf9156391b065e86ff81eb6cacd0a5b939a1121d7daf6241be69a8b1bfd195e6c7a206b3cf38e65e138589c611de3928db25fb9ae80f2679ba775e6ca4bafbd15e4a14b3c50700f5150f756e2150fcb12869bdeb7e6ce6c16c9c22bd276d4705804d56d8c84f698e6597aede255aaafec973807dc48bffdf577e8337360dbff638181d364dc6657062cd4c1a189a658a7c01703141a83845c34182c1f96267f9301094fd01517bd59e64bdad86560de413154d727bab59222789b75e67e0362394d2a5ef3a8b81a08b9d37da71440dee265434cea367af574a7c011189255946902b8cc4921780ff0bc70460a2c280fda0eedbd2a7757379f4a79ae5dcf970a766cafe8d0fb612bc6249f0882a532b1acacd1fb82b55c7dbe9609c6dbd2c6c6a770125f3e36f0a6fb2d29a50aea0ce0583ed3c23c8d42a682c4ffff8d5b85e46862dd76b612ac27a0f512e388a6867668e8"
 }
