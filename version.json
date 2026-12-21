@@ -1,13 +1,22 @@
 {
-  "version": "9.2.10",
-  "build": 67,
-  "date": "2026-12-21T04:19:39Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/67-4b9b00329c714a6e2c0eb4f358a9d586d05e589a7b3efb7dac87fc46343a097a.zip",
-  "size": 405575,
-  "sha256": "4b9b00329c714a6e2c0eb4f358a9d586d05e589a7b3efb7dac87fc46343a097a",
+  "version": "9.2.12",
+  "build": 69,
+  "date": "2026-12-21T09:01:11Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/69-bc1801cbd5a0f16f83c6af0626f8aae2dff2f344cc05e5dd17468859ed81fc4f.zip",
+  "size": 408650,
+  "sha256": "bc1801cbd5a0f16f83c6af0626f8aae2dff2f344cc05e5dd17468859ed81fc4f",
   "changes": [
-    "Технические работы"
+    "Мировой рейтинг обновляется при запуске, после боя и каждые 30 секунд, пока открыт.",
+    "Смена котика, наряда и ника синхронизируется автоматически. Исправлена смена ника.",
+    "Без сети видны последние результаты. При возвращении связи рейтинг обновляется.",
+    "APK 9.2.11 и новее поддерживает показ будущих нарядов через игровые обновления.",
+    "Паспорт пилота убран. Атлас противников и выбор титула перенесены в профиль.",
+    "В классическом журнале ранги открываются напрямую. Недельные испытания доступны в «Целях».",
+    "Обновлены кнопки профиля, атласа и карьеры пилота. Добавлены анимированные значки и подсветка.",
+    "Увеличены рамки всех восьми рангов в карьере пилота.",
+    "Во всех боевых режимах появились плавные переходы при старте, победе и поражении.",
+    "Переходы между этажами башни и секторами аркады стали плавнее. Бой начинается после анимации."
   ],
   "minShell": 50,
-  "signature": "552b846296df7ac65e67b239d60e18f9daab654544d17de07712e97f3011f46f5378de9c6aac4fbb02ed618aef7e025d7ba3c34a2de21e13160fc13d897ed9d8f1e37b5c447265bd423f324290be6fff785e4c431fdbe0819965ac90464b2cb5fc231477ad8390aef412862069288adfc42533570470989ce4a95be1cd3a447aef8f50fdcf96c50cfb44ba3f467e45c9c046f9176dd479439a2522648b712f7589b928c3aa9bdf87cae67f8b7307a82dd1596f2c233bd253a25831c89ed421039d7b8697ba51f1d67ce0f32a683a6020de60ff233e906ea4e3b2d99ebaa2b3f39d248b732174e3c1a20934929e8d4fda86104ba6f534d5223c7d88c9a5702a17850c91778a9453110dab4b18e2484886035d60827e22b3aa07197b8009517ccf2ca25a974dda2ff34f13345a282acacaa59713da79b41ebdcf69793d74517cb9ba8b3f6a85aa50559ffd4683c3a8dbc74906d851ee2bdcc5db9ec0945f79ffa1fedb10a7400e9853473f862eaea6ca7db66ebd21628228cb65df4e28d3fe5a2c"
+  "signature": "ce782f2890e6a128eb6a279db88c5024a1c09b3f38289740898bf92aac1c06ce8dd681d724c3fa004614eb957ef99e29c56d5317905321e9871b3d3ccf746064878798ec5f5531fdce368b1dc0f1f8f5c636497c27660e00c37da86259b109455f375e139491ff8f6734e8748bd7f2393c139c3418074da1cff08ae067a93d264aab8472bf323d656ee51bd78d2247822c1fff0ce2f7cc45d3fd2ca3ccdf73fdaf91dc0237cac7e122cea4c739bdbcab402d55a01bc2e33dfd035d3b83cc7354b28c0bb7e612b387d8f5fc4d8d3c5e414f8ce91103c3c266ca31858b324b33c55e91b45d33e77dbfa90920c10d27a2913fe97eadaf43538d72c7f913b7a3c47c371b38b1d86406e138475eda14cabb53a772edd68798b0095ce2fabcb64daef583ae72f4c27e93cbe54e7b95a3f3decae614a6e7665ec024504cdd517088bbd2d428dbe0a1fc4fba397ca78e423d853e5b95a64b7bf6262babb53531e2e2681a8f4174b7f46ecf2a36cfe850d12eb40a9e0e483ad244a895e32b5a5117685eb1"
 }
