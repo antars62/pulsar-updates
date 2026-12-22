@@ -1,16 +1,15 @@
 {
-  "version": "9.2.26",
-  "build": 83,
-  "date": "2026-12-22T18:55:56Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/83-eb4a2a0a013966e09647db2cd35e356de8978bedc4522c272a4daa2314694c29.zip",
-  "size": 241093,
-  "sha256": "eb4a2a0a013966e09647db2cd35e356de8978bedc4522c272a4daa2314694c29",
+  "version": "9.2.27",
+  "build": 84,
+  "date": "2026-12-22T19:06:40Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/84-db5896e11dbffea2e7fb20e971f801d6917b6ef3ab7fee83c18d97fb3bbd2e87.zip",
+  "size": 242023,
+  "sha256": "db5896e11dbffea2e7fb20e971f801d6917b6ef3ab7fee83c18d97fb3bbd2e87",
   "changes": [
-    "Объединили медали, задания дня и недельные испытания в разделе «Достижения».",
-    "У 50 медалей появились свои названия, значки, описания и анимация получения. Обновили цели и награды.",
-    "В мировом рейтинге можно открыть профиль пилота. Свою витрину из пяти медалей пока видишь только ты.",
-    "Обновили следы всех восьми рангов и исправили отображение формы в карьере пилота."
+    "Упростили профиль пилота. Четыре основные кнопки стали крупнее, а выбранный титул сохранился.",
+    "Перенос прогресса теперь в настройках. Обновили подсказки Байта.",
+    "Добавили короткие коды для персональных подарков."
   ],
   "minShell": 50,
-  "signature": "6f5c88ce8c9c1917ef67c56ef83e8faa41d2f9d5ef816e9449a69bccb8b2f3d6bd9ee819b4141a670a63d076285f6beef34bd4a45ef68c34de481e830966e418b414942b6a44fcaadb6555045dca082d0316fc040ad0f9270d628d11cff58b7aca36f3d38f3f6b4cacb85e8778945d8dc4e84c5e5bb8b20b3cfa5829c319fa43ee9011b723e844483e00a8063e617667cb0ae5518ef3fc22613da0a5b4fa1d3cea040233eb62dd168f91fd835a16c83a2a9e71cac93cd3d73b793c178e43bed1a1b2131eb9308f2e3e7ee925c525ae8f284018ff399f199bd7a993b5496874c0b1e0715418be3e699119b0f57b6314fc593746f80d257bb5bfd4476f993ca87b97ace09f18a5da96b2ccc67e6c282a646a528f4ddadf502bb85fdbea22cd799c1f00755c8462a3cf058d227b6f34fa38dabd60212832a68fe6da207d8028b94378f4aedd8e01c119256ee0eec7961215bcab84b69932703e39c8276eb1589640af719c0f7cfff5d3e445ea8b545ad22c3d275e708829b4fb6717f2969d35e46d"
+  "signature": "42952c487f5abbaffe1382dd10adb2d3f90086d8de5b02301a0fa80cbc6a1479f8b51a4aa5a5169f26bbf147e12807c42b4baedc86a6f8ac3917b87a112ad4e584085613433d993ba9907aad128d7ef39c5af5ec16b43b38fddb9a464a5ad4f3272f7d69710e0bed389a649d189c5b73038a2225c13075d5adb95c71745613cc5fa7a21a051b8d1e8fa53d2efd8fc7a7ebcaa147d76121133e8e2ca5468ceded9c9621854f924c4fa5e82d37689803ad040a89638451794a27243f0d8af3fedcdab86e74c341b5baab403d7768896357871965cc55a7e28ff97af767c056c2dc45332d4c9fd2a5645cb70306d41cf44528091b5f325387425ec6792e590ad6aae10e54b3d8e1a820ab22a28a730c95e34b0bba7ca9192d2c1fd752ff75c5b3bb7942510dc163df69ee531fc57c55641dfba5ffc94cac3808d63c38e9baa07e43ad0ed18c0d07079b62b3bb9f2436ee19227dd590c668cbb8a128fa7d7450cc888f56f159d3bd5d45c784e0b52ea48d92b7024f250d8cb347f479ea6a573864b0"
 }
