@@ -1,13 +1,15 @@
 {
-  "version": "9.2.29",
-  "build": 86,
-  "date": "2026-12-23T08:09:19Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/86-2416b191446b692e839906f6e4e3fa46c5a6362e19a051ef030279863a91a07d.zip",
-  "size": 242568,
-  "sha256": "2416b191446b692e839906f6e4e3fa46c5a6362e19a051ef030279863a91a07d",
+  "version": "9.2.30",
+  "build": 87,
+  "date": "2026-12-23T08:58:08Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/87-333c4c8543dd61d4eb89fc096b9cdb7bb53774548eeb058673f382058e9ff985.zip",
+  "size": 244479,
+  "sha256": "333c4c8543dd61d4eb89fc096b9cdb7bb53774548eeb058673f382058e9ff985",
   "changes": [
-    "Теперь в бою все восемь ранговых рамок украшены так же, как в карьере пилота."
+    "В «Подарках» появились вкладки «Ввести код» и «Моя коллекция» с анимированными кнопками.",
+    "В коллекции можно надевать подарочные наряды, выбирать рамки и следы, добавлять значки на витрину.",
+    "При получении кристаллов и ключей теперь появляется короткое подтверждение."
   ],
   "minShell": 50,
-  "signature": "d4841c52aac627e4fecd02538786eb856435cd909a23d019851997cc0d1e87edc17188aec455e3a65893c77f0dc1d09a538c00f7927a5d2dd32ca1327354197f325671acd2d6b98b5032154ecbc3420fd5628aaafbdb090adf9a420fedcb08ffbfebfecb3604e95bd4fca7de14fe44580d5dd0985546678a31dbddd2a5fc4f4e53b6f0a199df61ab4c0a793c698e076ea35e575c8968943c2e90d1ea8488b824cfc2f83397f1c3d637c0e698635d0a54b0dae8ce76a56a8a1703aa1f0af65cf76a32ebd361eb3ff5c9259de56312cd7885b82d1921073612ddeedae45242ebcf89a0c60a4902f0de5f45f4721ce78cd0f8ae9babcd7cc7b2963198a695758677a17fabde87f9ea989a71ad0edb75374426dc72c3523b1c5d961787c80df5502c9b2404c6564748549d25eab9a808e1d3c60a5def373cdbd72fd2e49d6288219ba8bdad78fcc875b6f00d9f102ac93846c18761c75c8ac2e5bf0fc96e943b4f264dfe036a70f48b6a5ee927b2f48fc5090ae05388d1f85896e249134e17c296f1"
+  "signature": "4f66562972f3f627dada21aaecc7c8ce15cabe71b79191d25f4423e6572f40a33cba53105607b76082989c6a0cef11d2b5305e33a8d46bfcc7f35178ab33a0f3ff2a323b886f5583f8f9ab9cbe7ec2379d4dbcd615342ce056a8cb7a2c5592fb69feac1a4977b3210bcc088fe2da6cd7af7d54f4ce70f063903a2e387af3b867b152af7f75dfb03957fa68c7a9138a3e696e623aa055664f0a69e13fc71f468601163d961cbcb2ab5439e050018d6764faa79e05737d4bd4baa99a9650264bf1a6a11f218925ff0a412c4fb5a13861e08ef417cf51e3e72a7c05632451a7f28a6a45ac824371fda8076775982086cb2e3def94949d9cf2b3e30efa70ef8fdb560dab3d0ec06abe120b7bbf31d80c6f1298452f51071d296a7e3b20c717a7a9b4bf316ee4b0b069690f181671017511434defe0c4470349a00f283d3ee6323eeadf531141769bac4e6dc501e5b27b00ac351514c0004705c9ea791654a98bd0c1f2e5d42ec9f6950af3e26cc113470cae0ca82dc1cdd8a49f49ce24b0feee4703"
 }
