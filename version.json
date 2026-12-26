@@ -1,17 +1,14 @@
 {
-  "version": "9.2.31",
-  "build": 88,
-  "date": "2026-12-23T09:31:38Z",
-  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/88-0b2c74deb6725a124be21c4cebb73ffd284dbc322f38d033e06df711d16087c9.zip",
-  "size": 246963,
-  "sha256": "0b2c74deb6725a124be21c4cebb73ffd284dbc322f38d033e06df711d16087c9",
-  "changes": [
-    "Байт получил новый справочник и подсказки о подарках и коллекции.",
-    "Обновили кнопки всех восьми кейсов. Листайте кейсы стрелками.",
-    "Мелкие метеоры дополнительных волн рассыпаются при касании без урона.",
-    "С 16-го этапа после пяти поражений на одном этапе усиливается помощь пилоту.",
-    "Со следующего дня подарок на палубе и каждое из трёх заданий дают по 10 кристаллов. После первой планеты цели дня немного сложнее."
-  ],
+  "version": "9.2.32",
+  "build": 89,
+  "date": "2026-12-24T11:58:30Z",
+  "url": "https://raw.githubusercontent.com/antars62/pulsar-updates/main/packages/89-ae572291cfc41a18e65e98db4306c089d9a761b1573881f9542b3548ca53b1b0.zip",
+  "size": 248186,
+  "sha256": "ae572291cfc41a18e65e98db4306c089d9a761b1573881f9542b3548ca53b1b0",
   "minShell": 50,
-  "signature": "a28b0c832275bd4fcea3ab7d188be8f94dab5c84bb650a810e02b728fb9f606f93b4c98956c8c67fe2e86c854adf4e5b36619ac34f14226824b567246c168d27fe03a4e4cce6a3947fbc359138d6bfc524b75ec0f277e01e767b643b1948290aecf81d2da6182480c5cd97bec7630c8705c5da63c32e00851de193af20e663e3a2f94715a3b1eedff410b9ecc0860bfca12e70dda7704a8286f4207a55c710e251cb36fcd50fb8c0a391b5911d1867609ac75176f4f4bc4267470c94d51d37f21b9a7b3c9615261bbc2b1362cf62da1392d57eaf7d4229e292c376a961827a32d22ecfb544fbae0ec5ade15d844708eb196f4f546d8cbad560eb4972e50fe3be9bc71e3f611d73b74da76a85eec3a7d4c54bbe07395198e6182489c14354d10d0d823145a3077f3b586b54ae6226da1843e3083d16086f63ce98c3d10aecec1a98e45a203db34f98d224450cd49982fe44f0ebd3020658a98f4a533c37942ab4718e13c4b73256c88a48e22bbf879b8e2fd60bcc0006b52826264e2e9e4e231c"
+  "changes": [
+    "Для закрытого теста нужна версия приложения 96. Установите её поверх прежней версии.",
+    "В новой версии можно получать медали от команды."
+  ],
+  "signature": "8ce7120edac9afaf7f8a65f6980b1733e303b97a4bf7550b5fe6b7500bd414391929a89a0a0c1ac1be86a1cef3af80b79dc8f72b64d6c05620b3db7b26b246dae77411d28bdbc5383b0da4ae1a56c31c03d5e3dd44f87b59391aca9eac4a8a3f05b2991145a6403f2804e289ab89491b566e0d702d90be28f478fb8a870c25e96fced17237032b0a979e2fec5d715442215353aeba4056b0baa632a04a5b9527a1dd4de6f697a79fe25ba29daf46a8cc9291bdcee5441841d315ad4ca68061abc873c4df31a20165f79256b2f9911eec2904d4a288cf2ef2ccac19263304e368461219f0e1f1a720d34826920ea87c0d6e7da9fccd43cd53da7d7d1bf6abeee3ea5e7b4987e19fa8e2a904cfd69126df7a03e2c3ef195e56893f013c1ae3fd49f7ca8d3388131e74bb35b0475899f1735206e6ca7477dcfc7c03ebe10e4744dd1c9f9dd17668df6c7edf065e9f283bafd1fae4f3d362b8cb89dadc12faa6773bacc524af4b0a43bd8c717d96875fefe1f30d09353b13dffcd5358cc9201eb70a"
 }
