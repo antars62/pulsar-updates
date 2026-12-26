@@ -1,1 +1,5 @@
-# pulsar-updates
+# Пульсар — Космические котики
+
+[Скачать APK 106](./Pulsar106.apk) · [Сайт игры](https://pulsar-cats-b1g66jpejsj0h8cj2ddc.website.yandexcloud.net/)
+
+Для обновления установите APK поверх текущей игры. Не удаляйте приложение и не очищайте данные.
