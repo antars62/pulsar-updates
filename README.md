@@ -1,5 +1,5 @@
 # Пульсар — Космические котики
 
-[Скачать APK 128](./Pulsar128.apk) · [Сайт игры](https://pulsar-cats-b1g66jpejsj0h8cj2ddc.website.yandexcloud.net/)
+[Скачать APK 132](./Pulsar132.apk) · [Сайт игры](https://pulsar-cats-b1g66jpejsj0h8cj2ddc.website.yandexcloud.net/)
 
 Для обновления установите APK поверх текущей игры. Не удаляйте приложение и не очищайте данные.
